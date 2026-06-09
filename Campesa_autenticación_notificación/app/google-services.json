@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "893281499449",
+    "project_id": "autenticacicon",
+    "storage_bucket": "autenticacicon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893281499449:android:0c3e2945ffaa9477d0d0e8",
+        "android_client_info": {
+          "package_name": "com.ucsm.autenticacion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "893281499449-a2qf7qjjcjd6mm39rc1g1p7tj28q17np.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAisqwYeR5SoM6rGROfFWJ_k7TKTxtKPPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "893281499449-a2qf7qjjcjd6mm39rc1g1p7tj28q17np.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
